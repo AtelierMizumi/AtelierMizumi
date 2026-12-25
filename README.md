@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Minh Thuận Trần. Linux desktops, web graphics, open hardware." width="100%">
+<img src="assets/banner.jpg" alt="Minh Thuận Trần. Linux desktops, web graphics, open hardware." width="100%">
 
 I'm a software engineering student in Da Nang, Vietnam. I like taking an interface I admire, working out how it was made, and rebuilding it so it runs on my own machine.
 
@@ -45,4 +45,16 @@ A tiny pixel-art cook who works above your Claude Code prompt.
 
 **Also worth a look:** [Bleach vs Naruto Reborn](https://github.com/AtelierMizumi/BleachVSNarutoReborn) (online play for a Flash classic) · [KotobaFlow](https://github.com/AtelierMizumi/KotobaFlow) (learn Japanese from video) · [Sofle firmware](https://github.com/AtelierMizumi/sofle-v2-oled-zmk-firmware) (animated keyboard screens) · [riceboot](https://github.com/AtelierMizumi/riceboot) (a Linux desktop in a browser tab) · [NixOS + KDE config](https://github.com/AtelierMizumi/nixos-kde-config)
 
-<sub>Mostly Rust, TypeScript, Python and QML, on Arch Linux. If something here helped you, you can <a href="https://www.buymeacoffee.com/thuanc177">buy me a coffee</a>.</sub>
+## Support
+
+<img src="assets/vietqr.jpg" alt="VietQR code for a Techcombank transfer to Tran Minh Thuan" width="180" align="right">
+
+If something here helped you, you can help me keep building.
+
+- **[GitHub Sponsors](https://github.com/sponsors/AtelierMizumi)**: from anywhere, with a GitHub account
+- **[Buy Me a Coffee](https://buymeacoffee.com/thuanc177)**: from anywhere, no GitHub account needed
+- **VietQR**: scan the code with a Vietnamese banking app
+
+<br clear="right">
+
+<sub>Mostly Rust, TypeScript, Python and QML, on Arch Linux.</sub>
